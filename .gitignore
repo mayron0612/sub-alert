@@ -1,0 +1,29 @@
+# Secrets & credentials
+keys/
+server/apns.json
+server/devices.json
+server/stats.json
+server/state.json
+server/.env
+
+# Database
+server/data.db
+server/data.db-shm
+server/data.db-wal
+
+# Python
+server/venv/
+server/__pycache__/
+*.pyc
+*.log
+
+# Xcode
+*.xcworkspace
+xcuserdata/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
